@@ -1,7 +1,7 @@
 {
   "info": {
     "_postman_id": "2457ef87-a7a7-401c-a6cf-94d3402bc0d8",
-    "name": "ShopNest - MERN",
+    "name": "MERN",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "27830807"
   },
@@ -33,7 +33,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n    \"name\":\"Shivansh\",\r\n    \"email\": \"user@gmail.com\",\r\n    \"password\": \"pass123\"\r\n}",
+              "raw": "{\r\n    \"name\":\"Krish\",\r\n    \"email\": \"user@gmail.com\",\r\n    \"password\": \"pass123\"\r\n}",
               "options": {
                 "raw": {
                   "language": "json"
